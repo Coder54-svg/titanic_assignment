@@ -7,7 +7,7 @@ def engineer_features(df):
     data = df.copy() 
  
     # Extract Title from Name 
-     data['Title'] = data['Name'].str.extract(r' ([A-Za-z]+)\.', expand=False)
+    data['Title'] = data['Name'].str.extract(r' ([A-Za-z]+)\.', expand=False)
  
     # Group rare titles 
     rare = ['Lady', 'Countess', 'Capt', 'Col', 'Don', 'Dr', 'Major', 'Rev', 'Sir', 'Jonkheer', 'Dona'] 
@@ -34,5 +34,5 @@ if __name__ == "__main__":
     train = pd.read_csv('data/train.csv') 
     cleaned = clean_data(train) 
     engineered = engineer_features(cleaned) 
-    print("? Feature engineering complete!") 
+    print("Feature engineering complete!") 
     print(engineered[['Title', 'FamilySize', 'IsAlone', 'FareLog', 'AgeBin']].head()) 

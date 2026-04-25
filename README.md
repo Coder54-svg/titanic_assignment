@@ -46,5 +46,6 @@ Predict passenger survival using feature engineering and selection.
 
 \## Author
 
-Amon Aiyabei Sawe
+Lewis Githinji
+
 
